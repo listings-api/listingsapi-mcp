@@ -276,6 +276,7 @@ See [skills publication notes](marketplaces/skills-sh.md) for validation and rel
 ## Documentation and support
 
 - Full API reference: [listingsapi.com/docs](https://listingsapi.com/docs)
+- Guide: [build a listings app with your AI agent](guides/build-a-listings-app.md)
 - MCP server page: [listingsapi.com/mcp](https://www.listingsapi.com/mcp)
 - SDKs for Python and Node: [listingsapi.com/sdks](https://listingsapi.com/sdks)
 - Agent skill for integrating the API into your own code: [listingsapi-integration](skills/listingsapi-integration/SKILL.md)
